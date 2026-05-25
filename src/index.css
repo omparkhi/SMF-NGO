@@ -1,29 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+
 @import "tailwindcss";
-@import "@fontsource/inter";
 
-/* Clash Display Font */
-@font-face {
-  font-family: "ClashDisplay";
-  src: url("./assets/fonts/ClashDisplay-Regular.otf") format("opentype");
-  font-weight: 400;
-  font-style: normal;
+@layer utilities {
+  .padding {
+    @apply px-3 py-4 sm:px-6 md:px-10 lg:px-20;
+  }
 }
 
-/* Tailwind Theme Fonts */
-@theme {
-  --font-heading: "ClashDisplay", sans-serif;
-  --font-body: "Inter", sans-serif;
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
-/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  font-family: var(--font-body);
+  font-family: "Nunito", sans-serif;
   background: #ffffff;
   color: #0f172a;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
+
+/* body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+ ;
+} */

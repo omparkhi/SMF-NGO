@@ -1,101 +1,65 @@
-import BusinessGrowthOrbit from "../common/BusinessGrowthOrbit";
 import CurvedLoop from "../common/CurvedLoop";
-import Grainient from "../common/Grainient";
-import TextType from "../common/TextType";
 
 export default function Hero() {
   return (
-    <section className="relative w-full overflow-hidden bg-white min-h-screen">
-      {/* Hero Container */}
-      <div className="relative h-[750px] w-full">
-        {/* Gradient Background */}
-        <div className="absolute inset-0 z-0">
-          {/* <Grainient
-            color1="#006aff"
-            color2="#ffffff"
-            color3="#006aff"
-            timeSpeed={0.5}
-            colorBalance={0}
-            warpStrength={1}
-            warpFrequency={5}
-            warpSpeed={2}
-            warpAmplitude={50}
-            blendAngle={0}
-            blendSoftness={0.05}
-            rotationAmount={500}
-            noiseScale={2}
-            grainAmount={0.1}
-            grainScale={2}
-            grainAnimated={false}
-            contrast={1.5}
-            gamma={1}
-            saturation={1}
-            centerX={0}
-            centerY={0}
-            zoom={0.9}
-          /> */}
-          <Grainient
-            color1="#ffffff"
-            color2="#589eff"
-            color3="#ffffff"
-            timeSpeed={1}
-            colorBalance={0}
-            warpStrength={1}
-            warpFrequency={5}
-            warpSpeed={2}
-            warpAmplitude={50}
-            blendAngle={0}
-            blendSoftness={0.05}
-            rotationAmount={500}
-            noiseScale={2}
-            grainAmount={0.1}
-            grainScale={2}
-            grainAnimated={false}
-            contrast={1.5}
-            gamma={1}
-            saturation={1}
-            centerX={0}
-            centerY={0}
-            zoom={0.9}
-          />
-        </div>
-
-        {/* Content */}
+    <section className="relative w-full overflow-hidden bg-[#F8F6F2] min-h-screen">
+      <div className="h-[750px] w-full">
         <div className="relative z-10 mx-auto flex h-full max-w-[1400px] flex-col items-center justify-center gap-14 px-6 md:flex-row md:justify-between">
           {/* Left Side */}
           <div className="max-w-[700px]">
-            <TextType
-              text={["We Build Powerful Websites & Software Solutions"]}
-              typingSpeed={75}
-              pauseDuration={1500}
-              showCursor
-              cursorCharacter="|"
-              deletingSpeed={50}
-              className="text-4xl font-bold leading-tight tracking-[-0.05em] text-[#0f2a6e] sm:text-5xl"
-            />
+            <h1 className="text-4xl font-bold leading-tight tracking-[-0.05em] text-[#173D3F] sm:text-5xl">
+              Decoding Human Potential Through Education, Psychology & Social
+              Reform
+            </h1>
 
-            {/* <h3 className="mt-6 max-w-[580px] text-xl font-bold leading-relaxed text-slate-900">
-              
-            </h3> */}
-
-            <p className="mt-6 max-w-[580px] text-lg leading-relaxed text-slate-900">
-              From stunning websites to enterprise-grade ERP systems — we
-              deliver end-to-end digital solutions that scale your business.
+            <p className="mt-6 max-w-[580px] text-lg leading-relaxed text-[#B58B4C]">
+              For over 21 years, Smart Foundation has empowered 30,000+ students
+              through psychometric guidance, life-skills education and community
+              transformation initiatives aligned with NEP 2020.
             </p>
+
+            <div className="flex items-center text-white gap-2 mt-5 cursor-pointer">
+              <button className="px-5 py-3 bg-[#b58b4c] rounded-xl font-medium">
+                Explore Our Impact
+              </button>
+              <button className="px-5 py-3 bg-[#b58b4c] rounded-xl font-medium">
+                Our Initiatives
+              </button>
+            </div>
           </div>
 
-          <BusinessGrowthOrbit />
+          {/* Right NGO Image Card */}
+          <div className="relative w-full max-w-[520px]">
+            <div className="absolute -left-5 -top-5 h-full w-full rounded-[32px] bg-[#E7E1D7]" />
+
+            <div className="relative overflow-hidden rounded-[32px] bg-white shadow-[0_30px_80px_rgba(0,0,0,0.12)]">
+              <img
+                src="https://images.pexels.com/photos/5212700/pexels-photo-5212700.jpeg"
+                alt="Smart Foundation student guidance session"
+                className="h-[500px] w-full object-cover"
+              />
+
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#173D3F]/90 to-transparent p-6">
+                <p className="max-w-[380px] text-lg font-medium leading-relaxed text-white">
+                  Empowering young minds through counselling, career guidance,
+                  skill development and self-awareness.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
-        <div className="absolute bottom-13 left-0 w-full z-20">
+
+        {/* Meaningful Scroll Strip */}
+        {/* <div className="absolute bottom-13 left-0 w-full z-20">
           <CurvedLoop
-            marqueeText=" We are the most affordable website development agency in Jharkhand  ✦  "
+            marqueeText=" Psychometric Profiling ✦ Career Mapping ✦ Mental Well-being ✦ Life Skills ✦ NEP 2020 Aligned Education ✦ 30,000+ Students Impacted ✦ 100+ Partner Institutes ✦ "
             speed={2}
             curveAmount={200}
             direction="right"
             interactive
             className="custom-text-style"
           />
-        </div>
+        </div> */}
       </div>
     </section>
   );

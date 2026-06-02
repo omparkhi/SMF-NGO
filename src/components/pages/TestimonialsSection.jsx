@@ -2,59 +2,59 @@ import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Amit Sharma",
-    role: "Real Estate Owner",
-    text: "The website looks clean, premium, and clients can easily explore our property listings.",
+    name: "Student Participant",
+    role: "Career Guidance Program",
+    text: "The session helped me understand my strengths and gave me clarity about the career path I should explore.",
   },
   {
-    name: "Priya Verma",
-    role: "Clinic Owner",
-    text: "Patients can now find our clinic services and contact details easily from mobile.",
+    name: "School Educator",
+    role: "Partner Institute",
+    text: "Smart Foundation’s workshops helped our students build confidence, communication skills and self-awareness.",
   },
   {
-    name: "Rahul Singh",
-    role: "E-Commerce Founder",
-    text: "Our online store is smooth, fast, and easy to manage from the admin panel.",
+    name: "Parent Representative",
+    role: "Counselling Initiative",
+    text: "The counselling support gave students a safe space to discuss academic pressure and emotional challenges.",
   },
   {
-    name: "Neha Gupta",
-    role: "NGO Founder",
-    text: "They built a trustable website for awareness, donations, and social work updates.",
+    name: "Program Coordinator",
+    role: "Skill Development Program",
+    text: "Their NEP-aligned approach connects education with life skills, employability and real student growth.",
   },
   {
-    name: "Vikram Patel",
-    role: "School Director",
-    text: "The school system helped us manage attendance, fees, and student records better.",
+    name: "Student Volunteer",
+    role: "Community Outreach",
+    text: "Working with Smart Foundation showed me how education can create deep change in communities.",
   },
   {
-    name: "Sana Khan",
-    role: "Restaurant Owner",
-    text: "Our website now looks modern and customers can check menu and location quickly.",
+    name: "Institution Head",
+    role: "Educational Collaboration",
+    text: "Their psychometric and career mapping programs brought structure and direction to student development.",
   },
 ];
 
 function TestimonialCard({ item }) {
   return (
-    <div className="w-[360px] shrink-0 rounded-[20px] border border-slate-200 bg-white/90 p-5 transition-all duration-300 hover:-translate-y-1">
+    <div className="w-[360px] shrink-0 rounded-[20px] border border-[#173D3F]/10 bg-[#F8F6F2] p-5 transition-all duration-300 hover:-translate-y-1">
       <div className="mb-4 flex items-center justify-between">
-        <div className="flex gap-1 text-blue-500">
+        <div className="flex gap-1 text-[#B58B4C]">
           {[...Array(5)].map((_, i) => (
             <Star key={i} size={13} fill="currentColor" />
           ))}
         </div>
 
-        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#E7E1D7] text-[#173D3F]">
           <Quote size={16} />
         </div>
       </div>
 
-      <p className="min-h-[54px] text-[13.5px] leading-relaxed text-slate-600">
+      <p className="min-h-[78px] text-[13.5px] leading-relaxed text-[#4A4A4A]">
         “{item.text}”
       </p>
 
-      <div className="mt-4 border-t border-slate-100 pt-4">
-        <h3 className="text-sm font-bold text-slate-950">{item.name}</h3>
-        <p className="mt-0.5 text-xs font-medium text-slate-500">{item.role}</p>
+      <div className="mt-4 border-t border-[#173D3F]/10 pt-4">
+        <h3 className="text-sm font-bold text-[#173D3F]">{item.name}</h3>
+        <p className="mt-0.5 text-xs font-medium text-[#B58B4C]">{item.role}</p>
       </div>
     </div>
   );
@@ -68,29 +68,30 @@ export default function TestimonialsSection() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-white py-24">
-      <div className="pointer-events-none absolute -left-40 top-20 h-[380px] w-[380px] rounded-full bg-blue-200/40 blur-[120px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-10 h-[380px] w-[380px] rounded-full bg-cyan-200/40 blur-[120px]" />
+    <section className="relative overflow-hidden bg-[#F8F6F2] py-24">
+      <div className="pointer-events-none absolute -left-40 top-20 h-[380px] w-[380px] rounded-full bg-[#B58B4C]/20 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-10 h-[380px] w-[380px] rounded-full bg-[#173D3F]/20 blur-[120px]" />
 
       <div className="relative z-10 mx-auto max-w-[1280px] px-6">
         <div className="mb-14 text-center">
-          <p className="mb-4 text-sm font-bold uppercase tracking-[0.25em] text-blue-600">
-            Testimonials
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.25em] text-[#B58B4C]">
+            Voices of Impact
           </p>
 
-          <h2 className="text-[clamp(30px,5vw,50px)] font-bold leading-[1.05] tracking-[-0.05em] text-slate-950">
-            What Our Clients Say
+          <h2 className="text-[clamp(30px,5vw,50px)] font-bold leading-[1.05] tracking-[-0.05em] text-[#173D3F]">
+            Stories From Students, Educators & Partners
           </h2>
 
-          <p className="mx-auto mt-2 max-w-[560px] text-[17px] leading-relaxed text-slate-500">
-            Real feedback from businesses we helped grow online.
+          <p className="mx-auto mt-4 max-w-[620px] text-[17px] leading-relaxed text-[#4A4A4A]">
+            Reflections from the people and institutions touched by Smart
+            Foundation’s educational and social development initiatives.
           </p>
         </div>
       </div>
 
       <div className="relative space-y-5">
-        <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-32 bg-gradient-to-r from-white via-white/90 to-transparent" />
-        <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-32 bg-gradient-to-l from-white via-white/90 to-transparent" />
+        <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-32 bg-gradient-to-r from-[#F8F6F2] via-[#F8F6F2]/90 to-transparent" />
+        <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-32 bg-gradient-to-l from-[#F8F6F2] via-[#F8F6F2]/90 to-transparent" />
 
         <div className="group flex overflow-hidden">
           <div className="flex min-w-max animate-[testimonialScrollRight_32s_linear_infinite] gap-5 px-5 group-hover:[animation-play-state:paused]">

@@ -8,7 +8,7 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-blue-600 text-white shadow-lg shadow-blue-600/25 hover:bg-blue-700 hover:-translate-y-0.5",
+      "bg-[#B58B4C] text-white shadow-lg hover:-translate-y-0.5 cursor-pointer  ",
     outline:
       "border border-slate-300 bg-white text-slate-900 hover:border-blue-600 hover:text-blue-600",
   };

@@ -54,7 +54,7 @@ export default function Navbar() {
       >
         {/* Logo + Brand */}
         <div className="flex items-center -ml-3">
-          <motion.img
+          {/* <motion.img
             src={Logo}
             alt="logo"
             animate={
@@ -62,7 +62,7 @@ export default function Navbar() {
             }
             transition={{ duration: 0.8, ease }}
             className="object-contain"
-          />
+          /> */}
           <AnimatePresence initial={false}>
             {!scrolled && (
               <motion.div
@@ -71,7 +71,7 @@ export default function Navbar() {
                 animate={{ opacity: 1, maxWidth: 120, x: 0 }}
                 exit={{ opacity: 0, maxWidth: 0, x: -10 }}
                 transition={{ duration: 0.6, ease }}
-                className="overflow-hidden whitespace-nowrap text-[16px] sm:text-[22px] font-bold text-blue-900"
+                className="overflow-hidden whitespace-nowrap text-[16px] sm:text-[22px] font-bold text-[#B58B4C]"
               >
                 SMF
               </motion.div>
@@ -127,7 +127,7 @@ export default function Navbar() {
                     }
               }
               transition={{ duration: 0.8, ease }}
-              className="rounded-xl text-[16px] font-medium text-black hover:text-blue-600 [text-shadow:0_1px_4px_rgba(255,255,255,0.5)]"
+              className="rounded-xl text-[16px] font-medium text-black hover:text-[#B58B4C] [text-shadow:0_1px_4px_rgba(255,255,255,0.5)]"
             >
               {link.label}
             </motion.a>
@@ -139,7 +139,7 @@ export default function Navbar() {
           animate={scrolled ? { scale: 0.95 } : { scale: 1 }}
           transition={{ duration: 0.8, ease }}
         >
-          <Button className="bg-blue-800 p-2 rounded-xl">Contact Us</Button>
+          <Button className="bg-[#B58B4C] p-2 rounded-xl">Contact Us</Button>
         </motion.div>
       </motion.nav>
     </header>

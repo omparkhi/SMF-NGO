@@ -2,7 +2,7 @@ import CurvedLoop from "../common/CurvedLoop";
 
 export default function Hero() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#F8F6F2] min-h-screen">
+    <section className="relative w-full overflow-hidden bg-orange-500 min-h-screen">
       <div className="h-[750px] w-full">
         <div className="relative z-10 mx-auto flex h-full max-w-[1400px] flex-col items-center justify-center gap-14 px-6 md:flex-row md:justify-between">
           {/* Left Side */}
